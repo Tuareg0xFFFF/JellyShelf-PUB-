@@ -21,6 +21,8 @@ What you get:
 - 40 themes, light and dark.
 
 > For help, see [Support](SUPPORT.md). For a question or an idea, start a [discussion](https://github.com/Tuareg0xFFFF/JellyShelf-PUB-/discussions). For your data, see [Privacy](PRIVACY.md).
+>
+> ❤️ JellyShelf for Linux is free. If it is useful to you, you can support its work with a tip on [PayPal](https://paypal.me/tuaregoxffff) or [Ko-fi](https://ko-fi.com/tuaregoxffff).
 
 The pictures show a real library. The titles and the artwork belong to their owners. The picture of Skip Intro shows an invented show.
 
