@@ -1,30 +1,51 @@
 # Privacy Policy for JellyShelf
 
-Last updated: December 19, 2026
+Last updated: December 20, 2026
 
-JellyShelf is a client for [Jellyfin](https://jellyfin.org), the self-hosted media server. This policy covers JellyShelf for Linux (`jellyshelf-gui` and `jellyshelf-cli`).
+JellyShelf is a client for [Jellyfin](https://jellyfin.org), the self-hosted media server. It runs on iPhone, iPad, Mac and Apple TV (from the App Store), and on Linux (`jellyshelf-gui` and `jellyshelf-cli`). This policy covers all of them.
 
 ## The short version
 
 - JellyShelf collects nothing for the developer. It has no analytics, no tracking, no ads, and no JellyShelf account.
-- Your library, your progress and your downloads stay on your computer and on the Jellyfin servers that you add.
-- JellyShelf talks to your Jellyfin servers, and to GitHub for updates. It talks to nothing else on the internet.
+- Your library, your progress and your downloads stay on your device and on the Jellyfin servers that you add.
+- JellyShelf talks to your Jellyfin servers. On Linux, it also talks to GitHub for updates. It talks to nothing else on the internet.
 
 ## What JellyShelf connects to
 
-**Your Jellyfin servers.** All that JellyShelf shows and plays comes from the servers that you add: sign-in, library, artwork, video, subtitles and playlists. JellyShelf sends your progress, your played marks and your favorites to the server, as each Jellyfin client does. It identifies itself to the server with its name, its version, the name of your computer and a random device id. The person who runs the server decides what the server keeps.
+**Your Jellyfin servers.** All that JellyShelf shows and plays comes from the servers that you add: sign-in, library, artwork, video, subtitles and playlists. JellyShelf sends your progress, your played marks and your favorites to the server, as each Jellyfin client does. It identifies itself to the server with its name, its version, a device name and a random device id. The device name is the name of your computer on Linux and on a Mac, and the type of device ("iPhone", "iPad" or "Apple TV") on the other Apple devices. The person who runs the server decides what the server keeps.
 
-**Subtitles from the internet.** When you use Find Subtitles, JellyShelf asks your Jellyfin server, and the server asks its subtitle provider. JellyShelf does not contact the provider.
+**Subtitles from the internet.** When you use Find Subtitles, JellyShelf asks your Jellyfin server, and the server asks its subtitle provider. JellyShelf does not contact the provider. Find Subtitles is on iPhone, iPad, Mac and Linux.
 
-**Watch Together and remote control.** Both go through your Jellyfin server. In a Watch Together group, the other members see what the group plays. Other apps can control JellyShelf only after you turn on remote control for that server.
+**Watch Together and remote control.** Both go through your Jellyfin server. In a Watch Together group, the other members see what the group plays. Other apps can control JellyShelf only after you turn on remote control for that server. Watch Together is on iPhone, iPad, Mac and Linux. Remote control is on all of the devices.
 
-**Your local network.** When you search for servers, JellyShelf sends one message to your local network, and the Jellyfin servers there answer it. Nothing in the message is about you.
+**Your local network.** When JellyShelf searches for servers, it sends a short message to your local network, and the Jellyfin servers there answer it. Nothing in the message is about you. The Linux app and the Apple TV app search for servers. On iPhone, iPad and Mac, you type the address of the server, and JellyShelf does not search.
 
-**GitHub.** The app looks for a new release at github.com when it starts, after each new connection to its daemon, and each hour. It downloads a release only when you choose to update. The check contains nothing about you or your library. GitHub sees your IP address, as each website does.
+On iPhone, iPad and Mac, the system can ask for your permission before JellyShelf connects to your local network. JellyShelf uses this access only to connect to your Jellyfin servers.
 
-**Nothing else.** JellyShelf never contacts a server of the developer. The app talks to its daemon over 127.0.0.1, with a key that changes on each start. Other computers cannot reach the daemon.
+**GitHub (Linux only).** The Linux app looks for a new release at github.com when it starts, after each new connection to its daemon, and each hour. It downloads a release only when you choose to update. The check contains nothing about you or your library. GitHub sees your IP address, as each website does.
+
+**Nothing else.** JellyShelf never contacts a server of the developer. On Linux, the app talks to its daemon over 127.0.0.1, with a key that changes on each start. Other computers cannot reach the daemon.
+
+## Apple devices
+
+The App Store does the purchase and the updates. If you share analytics with app developers, Apple can send crash reports and totals about the use of the app to the developer. This is a setting of Apple, and you can turn it off:
+
+- iPhone and iPad: Settings → Privacy & Security → Analytics & Improvements.
+- Mac: System Settings → Privacy & Security → Analytics & Improvements.
+- Apple TV: the Analytics & Improvements settings, in Settings → General.
 
 ## What JellyShelf keeps, and where
+
+**On iPhone, iPad and Mac**, all of it stays in the storage of the app on your device: the library database, the artwork, the downloads, the skip times and your settings. The sign-in tokens are in the Keychain. JellyShelf does not keep your password. On iPhone and iPad, the downloads are not in the backups of the device.
+
+**On Apple TV**, tvOS keeps the files of an app in a cache, and it can delete the cache when it needs space:
+
+- The cache: the library database, the artwork and the skip times. If tvOS deletes them, JellyShelf gets the library from your server again.
+- The settings of the app: your list of servers (their names, their addresses and your user names), the remote-control setting, the device id and your other settings. They stay when tvOS deletes the cache.
+- The Keychain: the sign-in tokens. JellyShelf does not keep your password.
+- The Top Shelf: a file with the Continue Watching and Next Up items of the server that you used last, at most ten of each. The file has their titles, their progress and the addresses of their pictures on your server. Only JellyShelf and its Top Shelf extension can read it. The Top Shelf gets the pictures from your server.
+
+**On Linux:**
 
 - `~/.local/share/jellyshelf`: the library database, the downloads and the device id.
 - `~/.config/jellyshelf`: your settings and your themes.
@@ -34,11 +55,20 @@ JellyShelf is a client for [Jellyfin](https://jellyfin.org), the self-hosted med
 
 ## Delete your data
 
-**Remove a server** in Settings → Servers. This deletes its sign-in token, its library on your computer and its downloads. It changes nothing on the server.
+**On all devices:**
 
-**Sign out** of a server. This deletes the token only, and keeps the library and the downloads.
+- **Remove a server.** This deletes its sign-in token, its library on your device and its downloads. It changes nothing on the server.
+- **Sign out** of a server. This deletes the token only, and keeps the library and the downloads.
 
-**Remove JellyShelf.** The uninstaller removes the programs, but not your data:
+Where you find these commands:
+
+- **iPhone, iPad and Mac**: in the Servers list, touch and hold the server (on a Mac, right-click it), then choose Delete Server or Sign Out. To open the Servers list from a library, choose Servers at the top of the sidebar. To delete all of the downloads, choose Remove All Downloads in the Downloads section of the list.
+- **Apple TV**: Settings → the server → Delete Server or Sign Out.
+- **Linux**: Settings → Servers.
+
+**Remove JellyShelf from an Apple device.** Delete the app, and the device removes its data. Apple devices can keep Keychain items after you delete an app. To delete the sign-in tokens at once, remove your servers first.
+
+**Remove JellyShelf from Linux.** The uninstaller removes the programs, but not your data:
 
 ```bash
 curl -fsSL https://github.com/Tuareg0xFFFF/JellyShelf-PUB-/releases/latest/download/install.sh | bash -s -- --uninstall

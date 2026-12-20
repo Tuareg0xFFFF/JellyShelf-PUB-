@@ -2,23 +2,25 @@
 
 ![JellyShelf for Linux: the desktop app on Home (left) and the player window (right)](screenshots/linux/apps.png)
 
-JellyShelf is an independent, third-party client for [Jellyfin](https://jellyfin.org), the self-hosted media server. It is not affiliated with the Jellyfin project. It plays the movies, the shows and the home videos of your server on the Linux desktop.
+JellyShelf is an independent, third-party client for [Jellyfin](https://jellyfin.org), the self-hosted media server. It is not affiliated with the Jellyfin project. It plays the movies, the shows and the home videos of your server on iPhone, iPad, Mac, Apple TV and the Linux desktop.
 
 - **Linux**: free.
-- **Apple**: apps for iPhone, iPad, Mac and Apple TV are in development. They are not released.
+- **Apple**: one app for iPhone, iPad, Mac and Apple TV, from the App Store. One purchase covers all four. See [Apple](#apple).
+<!-- App Store link: add after release -->
 
-JellyShelf is in active development. Each Linux release is signed, and the installer and the updater check the signature before they install it. Automatic tests cover the core and the desktop app.
+JellyShelf is in active development. Each Linux release is signed, and the installer and the updater check the signature before they install it. Automatic tests cover the core, the desktop app and the Apple apps.
 
 What you get:
 
-- A native desktop app. It is not a web page in a window.
-- The video in its own window, with the decoder of mpv and the controls of JellyShelf.
-- Your library on your computer. You can browse and search it when the server is off.
-- Downloads of the original files. Keep Downloaded gets the next episodes of a show, and removes the watched ones.
-- Skip Intro, a countdown to the next episode, and previews on the seek bar.
+- Native apps: a SwiftUI app on iPhone, iPad, Mac and Apple TV, and a desktop app on Linux. They are not web pages in a window.
+- Your library on your device. You can browse and search it when the server is off.
+- Downloads for offline play, on iPhone, iPad, Mac and Linux. Keep Downloaded gets the next episodes of a show, and removes the watched ones.
+- Skip Intro, and a countdown to the next episode.
 - Playlists, collections and folders that play as one list.
-- Watch Together: watch one video with other people, each on their own device.
-- 40 themes, light and dark.
+- Watch Together: watch one video with other people, each on their own device. It is on iPhone, iPad, Mac and Linux.
+- Remote control: other Jellyfin apps can cast to JellyShelf, after you turn it on.
+- On Linux: the video in its own window, with the decoder of mpv and the controls of JellyShelf, previews on the seek bar, and 40 themes, light and dark.
+- On Apple devices: the video player of Apple, with picture in picture and AirPlay on iPhone, iPad and Mac, and the Top Shelf on Apple TV.
 
 > For help, see [Support](SUPPORT.md). For a question or an idea, start a [discussion](https://github.com/Tuareg0xFFFF/JellyShelf-PUB-/discussions). For your data, see [Privacy](PRIVACY.md).
 >
@@ -209,6 +211,58 @@ The daemon is also a command line. `jellyshelf-cli help` lists its commands, for
 JellyShelf for Linux is free. If it is useful to you, you can support its work with a tip on [PayPal](https://paypal.me/tuaregoxffff) or [Ko-fi](https://ko-fi.com/tuaregoxffff). It is optional, and nothing in the app depends on it.
 
 For help with a problem, see [Support](SUPPORT.md).
+
+---
+
+## Apple
+
+JellyShelf for iPhone, iPad, Mac and Apple TV comes from the App Store. One purchase covers all four devices.
+
+<!-- App Store link: add after release -->
+
+### Devices and requirements
+
+- **iPhone and iPad**: iOS 18 or iPadOS 18, or later.
+- **Mac**: macOS 15 or later. It is a Mac app, not an iPad app on the Mac.
+- **Apple TV**: tvOS 18 or later.
+- **A Jellyfin server.** JellyShelf is tested with Jellyfin 12.4. It is not tested with older versions.
+
+### iPhone, iPad and Mac
+
+- **Sign-in**: Add Server opens on the first start. Type the address of your server. Then sign in with a user name and a password, or with Quick Connect. You can add more than one server.
+- **The library**: the sidebar has Home, a row for each library of your server, and Playlists. Home has Continue Watching, Next Up, the latest items of each library, and Favorites. Each library has the same tabs as on Linux.
+- **Pages, search and sort**: the same as on Linux. A movie has its cast, its chapters, its versions, its audio and subtitle tracks, and More Like This.
+- **Playlists and collections**: make them, change them and delete them in the app. The server decides if your account can change collections.
+- **Menus**: touch and hold an item, or right-click it on a Mac, for Mark as Played, Add to Favorites, Download, Add to Playlist and the other commands.
+- **Player**: AVKit, the video player of Apple, with picture in picture, AirPlay and Now Playing. Over the video, the bar of JellyShelf has Audio, Subtitles and the sleep timer.
+- **Direct play or transcode**: AVPlayer plays the original file when it can. If it cannot, or if your quality limit is lower than the bitrate of the file, the server converts the video.
+- **The same as on Linux**: Skip Intro and the other skip buttons, Autoplay, Find Subtitles, Watch Together and the streaming quality.
+- **No previews on the seek bar**: the seek bar of AVKit cannot show them.
+- **Downloads**: a movie, a video, an episode, a season or a full show. JellyShelf downloads the original file when AVPlayer can play it. If AVPlayer cannot play it, the server converts the video, and JellyShelf downloads the MP4 file that the server makes. Keep Downloaded works as on Linux.
+- **Offline**: the library, the search and the downloads work with no server. Your progress, played marks and favorites go to the server when it is back.
+- **Settings**: the Servers list has Remote Control, Downloads, Playback and Streaming Quality. To open it from a library, choose **Servers** at the top of the sidebar.
+- **Version**: the bottom of the sidebar shows the version of JellyShelf and of your server.
+
+### Apple TV
+
+- **Sign-in**: Add Server looks for the Jellyfin servers on your local network. Select one, or type its address. Then the app shows a Quick Connect code. To use a password, select **Sign In with Password**.
+- **All of your servers at once**: the sidebar has Search, then the Home, the libraries and the playlists of each server, then Settings.
+- **Search, sort, playlists and collections**: the same as on iPhone and iPad. Press and hold an item for its menu.
+- **Pages**: a movie, a show, an episode and a person have their pages, with the cast and More Like This. The pages have no track pickers.
+- **Player**: AVKit, with its own audio and subtitle menus. **Skip Intro** and **Next Episode** show on the video when they apply.
+- **Top Shelf**: move JellyShelf to the top row of the Home Screen. The Top Shelf then shows Continue Watching and Next Up of the server that you used last.
+- **Remote control**: Settings → Remote Control.
+- **Not on Apple TV**: downloads, Watch Together, Find Subtitles, the sleep timer, picture in picture, and previews on the seek bar.
+- **Storage**: tvOS keeps the library of an app in a cache, and it can delete the cache when it needs space. JellyShelf then gets the library from your server again. Your servers and your settings stay.
+- **Version**: the bottom of Settings shows it.
+
+### How the Apple app works
+
+- **One app**: the Swift core of JellyShelf is in the app. It is the same code as the daemon on Linux. Apple devices have no daemon.
+- **Video**: AVPlayer and AVKit, the video player of Apple. The Apple app does not use mpv.
+- **Library**: a SQLite database in the storage of the app. On Apple TV, it is in the cache.
+- **Sign-in**: the tokens are in the Keychain.
+- **Updates**: the App Store installs them.
 
 ---
 
