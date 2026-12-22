@@ -28,7 +28,7 @@ On iPhone, iPad and Mac, the system can ask for your permission before JellyShel
 
 ## Apple devices
 
-The App Store does the purchase and the updates. If you share analytics with app developers, Apple can send crash reports and totals about the use of the app to the developer. This is a setting of Apple, and you can turn it off:
+The App Store does the updates and the in-app purchase of JellyShelf Pro. JellyShelf asks the App Store for the price, and whether your Apple Account has this purchase. JellyShelf does not get your name or your payment details. If you share analytics with app developers, Apple can send crash reports and totals about the use of the app to the developer. This is a setting of Apple, and you can turn it off:
 
 - iPhone and iPad: Settings → Privacy & Security → Analytics & Improvements.
 - Mac: System Settings → Privacy & Security → Analytics & Improvements.
