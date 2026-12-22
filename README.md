@@ -5,7 +5,7 @@
 JellyShelf is an independent, third-party client for [Jellyfin](https://jellyfin.org), the self-hosted media server. It is not affiliated with the Jellyfin project. It plays the movies, the shows and the home videos of your server on iPhone, iPad, Mac, Apple TV and the Linux desktop.
 
 - **Linux**: free.
-- **Apple**: one app for iPhone, iPad, Mac and Apple TV, from the App Store. One purchase covers all four. See [Apple](#apple).
+- **Apple**: one app for iPhone, iPad, Mac and Apple TV, from the App Store. It is free, with one in-app purchase, JellyShelf Pro. See [Apple](#apple).
 <!-- App Store link: add after release -->
 
 JellyShelf is in active development. Each Linux release is signed, and the installer and the updater check the signature before they install it. Automatic tests cover the core, the desktop app and the Apple apps.
@@ -216,7 +216,13 @@ For help with a problem, see [Support](SUPPORT.md).
 
 ## Apple
 
-JellyShelf for iPhone, iPad, Mac and Apple TV comes from the App Store. One purchase covers all four devices.
+JellyShelf for iPhone, iPad, Mac and Apple TV comes from the App Store. It is free, with one in-app purchase, **JellyShelf Pro**. Pro unlocks these features on iPhone, iPad and Mac:
+
+- Downloads and Keep Downloaded
+- Watch Together
+- Find Subtitles
+
+All other features are free. You buy Pro one time, and it covers all of your devices. It does not add any videos.
 
 <!-- App Store link: add after release -->
 

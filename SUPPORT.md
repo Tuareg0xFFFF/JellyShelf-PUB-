@@ -52,7 +52,10 @@ Do **not** post the address of your server, your user name, your password, a Qui
 No. JellyShelf is a client for Jellyfin, and it needs a server. Learn more at https://jellyfin.org.
 
 **What does it cost?**
-On Apple devices, one purchase (US $3.99) covers iPhone, iPad, Mac and Apple TV. JellyShelf for Linux is free.
+On Apple devices, JellyShelf is free. One in-app purchase, JellyShelf Pro (US $4.99), unlocks downloads, Keep Downloaded, Watch Together and Find Subtitles. You buy it one time, and it covers iPhone, iPad and Mac. Nothing on Apple TV needs it. JellyShelf for Linux is free, with all of its features.
+
+**I bought JellyShelf Pro, and the app does not show it. What do I do?**
+Open the Servers list (on Apple TV, Settings) and choose Restore Purchases. Use the same Apple Account that made the purchase.
 
 **Which Apple devices does it run on?**
 iPhone with iOS 18 or later, iPad with iPadOS 18 or later, Mac with macOS 15 or later, and Apple TV with tvOS 18 or later. The [README](README.md#apple) tells what each device has.
@@ -67,7 +70,7 @@ No. On Apple TV, JellyShelf has no downloads, no Watch Together, no Find Subtitl
 AVPlayer, the video player of Apple, cannot play some files, for example MKV files. For such a file, your server converts the video to an MP4 file, and JellyShelf downloads that file. The server must make the file first, so the download can take more time.
 
 **I do not see Watch Together or Find Subtitles. Why?**
-Your Jellyfin account needs the permission for each of them. The administrator of the server gives it. For Find Subtitles, the server also needs a subtitle provider. The Apple TV app has neither of them.
+On Apple devices, both need JellyShelf Pro. Your Jellyfin account also needs the permission for each of them. The administrator of the server gives it. For Find Subtitles, the server also needs a subtitle provider. The Apple TV app has neither of them.
 
 **I do not see Skip Intro or the previews on the seek bar. Why?**
 Your server must have the data. Skip buttons need the media segments of the video, and previews need trickplay images. The administrator of the server turns them on. On Apple devices, JellyShelf shows no previews on the seek bar, because the seek bar of AVKit cannot show them.
