@@ -52,7 +52,7 @@ Do **not** post the address of your server, your user name, your password, a Qui
 No. JellyShelf is a client for Jellyfin, and it needs a server. Learn more at https://jellyfin.org.
 
 **What does it cost?**
-On Apple devices, JellyShelf is free. One in-app purchase, JellyShelf Pro (US $4.99), unlocks downloads, Keep Downloaded, Watch Together and Find Subtitles. You buy it one time, and it covers iPhone, iPad and Mac. Nothing on Apple TV needs it. JellyShelf for Linux is free, with all of its features.
+On Apple devices, JellyShelf is free. One in-app purchase, JellyShelf Pro (US $4.99), unlocks downloads, Save as File, Keep Downloaded, Watch Together and Find Subtitles. You buy it one time, and it covers iPhone, iPad and Mac. Nothing on Apple TV needs it. JellyShelf for Linux is free, with all of its features.
 
 **I bought JellyShelf Pro, and the app does not show it. What do I do?**
 Open the Servers list (on Apple TV, Settings) and choose Restore Purchases. Use the same Apple Account that made the purchase.
@@ -97,7 +97,7 @@ Yes. Run `jellyshelf-cli serve` in its own terminal or in a tmux pane. The app a
 Yes. Use picture in picture. The video then plays in a small window over your other apps.
 
 **Does JellyShelf send my data to other places?**
-It talks only to your Jellyfin servers. On Linux, it also talks to GitHub for updates. See [PRIVACY.md](PRIVACY.md).
+No. It talks to your Jellyfin servers, and on Linux also to GitHub for updates. An administrator who uses Identify or Choose Picture on iPhone, iPad or Mac also loads preview pictures from their providers. See [PRIVACY.md](PRIVACY.md).
 
 **How do I delete my data?**
 Remove the server in JellyShelf. [PRIVACY.md](PRIVACY.md#delete-your-data) tells how on each device.

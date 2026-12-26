@@ -1,6 +1,6 @@
 # Privacy Policy for JellyShelf
 
-Last updated: December 20, 2026
+Last updated: December 26, 2026
 
 JellyShelf is a client for [Jellyfin](https://jellyfin.org), the self-hosted media server. It runs on iPhone, iPad, Mac and Apple TV (from the App Store), and on Linux (`jellyshelf-gui` and `jellyshelf-cli`). This policy covers all of them.
 
@@ -8,13 +8,15 @@ JellyShelf is a client for [Jellyfin](https://jellyfin.org), the self-hosted med
 
 - JellyShelf collects nothing for the developer. It has no analytics, no tracking, no ads, and no JellyShelf account.
 - Your library, your progress and your downloads stay on your device and on the Jellyfin servers that you add.
-- JellyShelf talks to your Jellyfin servers. On Linux, it also talks to GitHub for updates. It talks to nothing else on the internet.
+- JellyShelf talks to your Jellyfin servers. On Linux, it also talks to GitHub for updates. On iPhone, iPad and Mac, an administrator who uses Identify or Choose Picture also gets preview pictures from their providers, for example The Movie Database. It talks to nothing else on the internet.
 
 ## What JellyShelf connects to
 
 **Your Jellyfin servers.** All that JellyShelf shows and plays comes from the servers that you add: sign-in, library, artwork, video, subtitles and playlists. JellyShelf sends your progress, your played marks and your favorites to the server, as each Jellyfin client does. It identifies itself to the server with its name, its version, a device name and a random device id. The device name is the name of your computer on Linux and on a Mac, and the type of device ("iPhone", "iPad" or "Apple TV") on the other Apple devices. The person who runs the server decides what the server keeps.
 
 **Subtitles from the internet.** When you use Find Subtitles, JellyShelf asks your Jellyfin server, and the server asks its subtitle provider. JellyShelf does not contact the provider. Find Subtitles is on iPhone, iPad, Mac and Linux.
+
+**Pictures for Identify and Choose Picture (iPhone, iPad and Mac).** Only an administrator of a Jellyfin server has these two commands. They show pictures that are not on your server yet, so JellyShelf loads the small previews directly from the providers that your server names. Usually this is image.tmdb.org, of The Movie Database. It can be a different host, for example that of a plugin on your server. The host sees your IP address, which picture you look at, and the name and the version numbers of JellyShelf and of the system. From the picture, it can know the movie or the series. It does not get your account, your password, the address of your server or your library. JellyShelf loads these pictures only while one of the two windows is open, and it does not keep them. If you do not use the two commands, nothing goes to a provider.
 
 **Watch Together and remote control.** Both go through your Jellyfin server. In a Watch Together group, the other members see what the group plays. Other apps can control JellyShelf only after you turn on remote control for that server. Watch Together is on iPhone, iPad, Mac and Linux. Remote control is on all of the devices.
 
@@ -24,7 +26,7 @@ On iPhone, iPad and Mac, the system can ask for your permission before JellyShel
 
 **GitHub (Linux only).** The Linux app looks for a new release at github.com when it starts, after each new connection to its daemon, and each hour. It downloads a release only when you choose to update. The check contains nothing about you or your library. GitHub sees your IP address, as each website does.
 
-**Nothing else.** JellyShelf never contacts a server of the developer. On Linux, the app talks to its daemon over 127.0.0.1, with a key that changes on each start. Other computers cannot reach the daemon.
+**Nothing else.** JellyShelf contacts no other host, and never a server of the developer. On Linux, the app talks to its daemon over 127.0.0.1, with a key that changes on each start. Other computers cannot reach the daemon.
 
 ## Apple devices
 
@@ -37,6 +39,8 @@ The App Store does the updates and the in-app purchase of JellyShelf Pro. JellyS
 ## What JellyShelf keeps, and where
 
 **On iPhone, iPad and Mac**, all of it stays in the storage of the app on your device: the library database, the artwork, the downloads, the skip times and your settings. The sign-in tokens are in the Keychain. JellyShelf does not keep your password. On iPhone and iPad, the downloads are not in the backups of the device.
+
+With Save as File…, you put a video in a folder that you choose. That file is yours. It is outside JellyShelf, other apps can open it, and JellyShelf does not delete it. If the folder is in iCloud Drive or in a different service, that service gets the file.
 
 **On Apple TV**, tvOS keeps the files of an app in a cache, and it can delete the cache when it needs space:
 
@@ -57,7 +61,7 @@ The App Store does the updates and the in-app purchase of JellyShelf Pro. JellyS
 
 **On all devices:**
 
-- **Remove a server.** This deletes its sign-in token, its library on your device and its downloads. It changes nothing on the server.
+- **Remove a server.** This deletes its sign-in token, its library on your device and its downloads. It changes nothing on the server. Files that you saved with Save as File… stay where you put them.
 - **Sign out** of a server. This deletes the token only, and keeps the library and the downloads.
 
 Where you find these commands:
