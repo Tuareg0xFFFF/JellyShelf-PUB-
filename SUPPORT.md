@@ -2,7 +2,7 @@
 
 JellyShelf is a Jellyfin client for iPhone, iPad, Mac, Apple TV and the Linux desktop. Here is how to get help, report a problem, or ask for a feature.
 
-Last updated: December 20, 2026
+Last updated: December 27, 2026
 
 ## How to get help
 
@@ -52,7 +52,7 @@ Do **not** post the address of your server, your user name, your password, a Qui
 No. JellyShelf is a client for Jellyfin, and it needs a server. Learn more at https://jellyfin.org.
 
 **What does it cost?**
-On Apple devices, JellyShelf is free. One in-app purchase, JellyShelf Pro (US $4.99), unlocks downloads, Save as File, Keep Downloaded, Watch Together and Find Subtitles. You buy it one time, and it covers iPhone, iPad and Mac. Nothing on Apple TV needs it. JellyShelf for Linux is free, with all of its features.
+On Apple devices, JellyShelf is free. One in-app purchase, JellyShelf Pro (US $4.99), unlocks downloads, Keep Downloaded, Watch Together, Find Subtitles and, in version 1.0.4 or later, Save as File. You buy it one time, and it covers iPhone, iPad and Mac. Nothing on Apple TV needs it. JellyShelf for Linux is free, with all of its features.
 
 **I bought JellyShelf Pro, and the app does not show it. What do I do?**
 Open the Servers list (on Apple TV, Settings) and choose Restore Purchases. Use the same Apple Account that made the purchase.
@@ -64,7 +64,7 @@ iPhone with iOS 18 or later, iPad with iPadOS 18 or later, Mac with macOS 15 or 
 x86_64 or aarch64 with glibc 2.39 or later: Ubuntu 24.04 or later, Debian 13 or later, Fedora 40 or later, and rolling distros. The [README](README.md#requirements) lists the libraries.
 
 **Does the Apple TV app have all of the features?**
-No. On Apple TV, JellyShelf has no downloads, no Watch Together, no Find Subtitles, no sleep timer and no picture in picture. tvOS keeps the files of an app only in a cache, so the Apple TV keeps no downloads.
+No. On Apple TV, JellyShelf has no downloads, no Save as File, no Watch Together, no Find Subtitles, no change of metadata and no picture in picture. tvOS keeps the files of an app only in a cache, so the Apple TV keeps no downloads.
 
 **Why does the server convert some downloads on Apple devices?**
 AVPlayer, the video player of Apple, cannot play some files, for example MKV files. For such a file, your server converts the video to an MP4 file, and JellyShelf downloads that file. The server must make the file first, so the download can take more time.
@@ -73,7 +73,7 @@ AVPlayer, the video player of Apple, cannot play some files, for example MKV fil
 On Apple devices, both need JellyShelf Pro. Your Jellyfin account also needs the permission for each of them. The administrator of the server gives it. For Find Subtitles, the server also needs a subtitle provider. The Apple TV app has neither of them.
 
 **I do not see Skip Intro or the previews on the seek bar. Why?**
-Your server must have the data. Skip buttons need the media segments of the video, and previews need trickplay images. The administrator of the server turns them on. On Apple devices, JellyShelf shows no previews on the seek bar, because the seek bar of AVKit cannot show them.
+Your server must have the data. Skip buttons need the media segments of the video, and previews need trickplay images. The administrator of the server turns them on. On iPhone, iPad and Mac, the previews need JellyShelf 1.0.4 or later. The Apple TV app shows no previews on the seek bar.
 
 **Why does my iPhone, iPad or Mac ask for access to the local network?**
 JellyShelf connects to your Jellyfin server, and the server is often on your local network. If you do not allow the access, JellyShelf cannot connect to a server on your local network. To change your answer, go to Settings → Privacy & Security → Local Network on iPhone and iPad, or to System Settings → Privacy & Security → Local Network on a Mac.
@@ -97,7 +97,7 @@ Yes. Run `jellyshelf-cli serve` in its own terminal or in a tmux pane. The app a
 Yes. Use picture in picture. The video then plays in a small window over your other apps.
 
 **Does JellyShelf send my data to other places?**
-No. It talks to your Jellyfin servers, and on Linux also to GitHub for updates. An administrator who uses Identify or Choose Picture on iPhone, iPad or Mac also loads preview pictures from their providers. See [PRIVACY.md](PRIVACY.md).
+No. It talks to your Jellyfin servers, and on Linux also to GitHub for updates. In version 1.0.4 or later, an administrator who uses Identify or Choose Picture on iPhone, iPad or Mac also loads preview pictures from their providers. See [PRIVACY.md](PRIVACY.md).
 
 **How do I delete my data?**
 Remove the server in JellyShelf. [PRIVACY.md](PRIVACY.md#delete-your-data) tells how on each device.
