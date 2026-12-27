@@ -6,7 +6,7 @@ JellyShelf is an independent, third-party client for [Jellyfin](https://jellyfin
 
 - **Linux**: free.
 - **Apple**: one app for iPhone, iPad, Mac and Apple TV, from the App Store. It is free, with one in-app purchase, JellyShelf Pro. See [Apple](#apple).
-  [JellyShelf in the App Store](https://apps.apple.com/app/id6849975274): the app for iPhone and iPad is available. The apps for Mac and Apple TV are in the review of Apple.
+  [JellyShelf in the App Store](https://apps.apple.com/app/id6849975274): for iPhone and iPad now, and for Mac and Apple TV after the review of Apple.
 
 JellyShelf is in active development. Each Linux release is signed, and the installer and the updater check the signature before they install it. Automatic tests cover the core, the desktop app and the Apple apps.
 
@@ -20,7 +20,8 @@ What you get:
 - Watch Together: watch one video with other people, each on their own device. It is on iPhone, iPad, Mac and Linux.
 - Remote control: other Jellyfin apps can cast to JellyShelf, after you turn it on.
 - On Linux: the video in its own window, with the decoder of mpv and the controls of JellyShelf, previews on the seek bar, and 40 themes, light and dark.
-- On Apple devices: a player with chapters, preview pictures, playback speed, picture in picture and AirPlay on iPhone, iPad and Mac. On Apple TV: the video player of Apple, and the Top Shelf.
+- On iPhone, iPad and Mac: picture in picture and AirPlay. Version 1.0.4 and later have the player of JellyShelf, with chapters, preview pictures and playback speed.
+- On Apple TV: the video player of Apple, and the Top Shelf.
 
 > For help, see [Support](SUPPORT.md). For a question or an idea, start a [discussion](https://github.com/Tuareg0xFFFF/JellyShelf-PUB-/discussions). For your data, see [Privacy](PRIVACY.md).
 >
@@ -219,13 +220,13 @@ For help with a problem, see [Support](SUPPORT.md).
 JellyShelf for iPhone, iPad, Mac and Apple TV comes from the App Store. It is free, with one in-app purchase, **JellyShelf Pro**. Pro unlocks these features on iPhone, iPad and Mac:
 
 - Downloads and Keep Downloaded
-- Save as File
+- Save as File (version 1.0.4 or later)
 - Watch Together
 - Find Subtitles
 
 All other features are free. You buy Pro one time, and it covers all of your devices. It does not add any videos.
 
-[JellyShelf in the App Store](https://apps.apple.com/app/id6849975274): the app for iPhone and iPad is available. The apps for Mac and Apple TV are in the review of Apple.
+[JellyShelf in the App Store](https://apps.apple.com/app/id6849975274): for iPhone and iPad now, and for Mac and Apple TV after the review of Apple.
 
 ### Devices and requirements
 
@@ -241,13 +242,13 @@ All other features are free. You buy Pro one time, and it covers all of your dev
 - **Pages, search and sort**: the same as on Linux. A movie has its cast, its chapters, its versions, its audio and subtitle tracks, and More Like This.
 - **Playlists and collections**: make them, change them and delete them in the app. The server decides if your account can change collections.
 - **Menus**: touch and hold an item, or right-click it on a Mac, for Mark as Played, Add to Favorites, Download, Add to Playlist and the other commands.
-- **Player**: the controls of JellyShelf, with chapters, playback speed, audio and subtitles, the quality of the stream, the sleep timer, picture in picture, AirPlay and Now Playing. While you watch, you can read the story, the cast and the ratings.
+- **Player** (version 1.0.4 or later): the controls of JellyShelf, with chapters, playback speed, audio and subtitles, the quality of the stream, the sleep timer, picture in picture, AirPlay and Now Playing. While you watch, you can read the story, the cast and the ratings. An older version has the video player of Apple, with picture in picture, AirPlay, Now Playing and the sleep timer.
 - **Direct play or transcode**: AVPlayer plays the original file when it can. If it cannot, or if your quality limit is lower than the bitrate of the file, the server converts the video.
 - **The same as on Linux**: Skip Intro and the other skip buttons, Autoplay, Find Subtitles, Watch Together and the streaming quality.
-- **Previews on the seek bar**: the picture at the time that you choose. The server must have trickplay images.
+- **Previews on the seek bar** (version 1.0.4 or later): the picture at the time that you choose. The server must have trickplay images.
 - **Downloads**: a movie, a video, an episode, a season or a full show. JellyShelf downloads the original file when AVPlayer can play it. If AVPlayer cannot play it, the server converts the video, and JellyShelf downloads the MP4 file that the server makes. Keep Downloaded works as on Linux.
-- **Save as File**: save a video as a normal file in a folder that you choose. The server decides if your account can download.
-- **Metadata**: the administrator of a server with Jellyfin 12.2 or later can change the metadata, correct a wrong match and choose a different picture.
+- **Save as File** (version 1.0.4 or later): save a video as a normal file in a folder that you choose. The server decides if your account can download.
+- **Metadata** (version 1.0.4 or later): the administrator of a server with Jellyfin 12.2 or later can change the metadata, correct a wrong match and choose a different picture.
 - **Offline**: the library, the search and the downloads work with no server. Your progress, played marks and favorites go to the server when it is back.
 - **Settings**: the Servers list has Remote Control, Downloads, Playback and Streaming Quality. To open it from a library, choose **Servers** at the top of the sidebar.
 - **Version**: the bottom of the sidebar shows the version of JellyShelf and of your server.
@@ -268,7 +269,7 @@ All other features are free. You buy Pro one time, and it covers all of your dev
 ### How the Apple app works
 
 - **One app**: the Swift core of JellyShelf is in the app. It is the same code as the daemon on Linux. Apple devices have no daemon.
-- **Video**: AVPlayer of Apple. The controls are those of JellyShelf on iPhone, iPad and Mac, and those of AVKit on Apple TV. The Apple app does not use mpv.
+- **Video**: AVPlayer of Apple. The controls are those of JellyShelf on iPhone, iPad and Mac (version 1.0.4 or later), and those of AVKit on Apple TV. The Apple app does not use mpv.
 - **Library**: a SQLite database in the storage of the app. On Apple TV, it is in the cache.
 - **Sign-in**: the tokens are in the Keychain.
 - **Updates**: the App Store installs them.
