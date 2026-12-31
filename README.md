@@ -19,6 +19,8 @@ What you get:
 - Playlists, collections and folders that play as one list.
 - Watch Together: watch one video with other people, each on their own device. It is on iPhone, iPad, Mac and Linux.
 - Remote control: other Jellyfin apps can cast to JellyShelf, after you turn it on.
+- Save as File: a video as a normal file, in a folder that you choose. It is on iPhone, iPad, Mac and Linux.
+- For the administrator of a server: change the metadata, correct a wrong match and choose a different picture. It is on iPhone, iPad, Mac and Linux.
 - On Linux: the video in its own window, with the decoder of mpv and the controls of JellyShelf, previews on the seek bar, and 40 themes, light and dark.
 - On iPhone, iPad and Mac: picture in picture and AirPlay. Version 1.0.4 and later have the player of JellyShelf, with chapters, preview pictures and playback speed.
 - On Apple TV: the video player of Apple, and the Top Shelf.
@@ -57,19 +59,22 @@ There is no terminal app.
 - **Home**: Continue Watching, Next Up, the latest items of each library, and Favorites.
 - **Tabs**: a movie library has Movies, Collections and Genres. A show library has Shows, Next Up and Genres. A library of home videos has Folders, All and Genres.
 - **Detail pane**: the picture, the progress, the download state and the description of the selected item. A click selects an item, and a second click opens or plays it.
-- **Pages**: a movie has its cast, its chapters, its audio and subtitle tracks, its versions and More like this. A show has its seasons and episodes. A person has all of their titles.
+- **Pages**: a movie has its cast and crew, its chapters, its audio and subtitle tracks, its versions and More like this. A show has its seasons and episodes. You can select and copy a description. A person has all of their titles.
 - **Sort**: by name, date added, release date, rating, runtime, date played or play count, in both directions. The app remembers the order of each list.
 - **Search**: people, genres, collections, movies, shows, episodes and videos, in one field.
 - **Playlists and collections**: make them, change them and delete them in the app. The server decides if your account can change collections.
 - **Menus**: right-click an item for Mark as Played, Add to Favorites, Download, Add to Playlist and the other commands.
+- **Metadata**: the administrator of a server with Jellyfin 12.2 or later can change the metadata (Edit Metadata…), correct a wrong match (Identify…) and choose a different picture (Choose Picture…).
 - **Back and Forward**: the buttons in the header, or Alt+Left and Alt+Right. The back and forward buttons of a mouse also work, and so does a sideways swipe on a touchpad.
 
 ### Playback
 
-- **Player window**: the video plays in a window of its own. It has the seek bar, the chapters, the tracks, the volume and fullscreen. The desktop app is the remote control of this window.
+- **Player window**: the video plays in a window of its own. It has the seek bar, the chapters, the tracks, the playback speed, the volume and fullscreen. The desktop app is the remote control of this window, with the same controls, the queue, and the story, the cast and the ratings of what plays.
 - **Direct play or transcode**: mpv plays the original file. When your quality limit is lower than the bitrate of the file, the server converts the video.
 - **Streaming quality**: one limit for the home network and one for the internet, from 80 Mbps to 420 kbps, or Maximum. The default is Maximum.
-- **Audio and subtitles**: JellyShelf remembers your choice for each show and each movie. You can also set the preferred languages.
+- **Audio and subtitles**: JellyShelf remembers your choice for each show and each movie. You can also set the preferred languages. One press turns the subtitles on or off, and JellyShelf remembers that for each spoken language.
+- **Ends at**: the time at which the video ends, beside the time that is left.
+- **Retry**: if a video cannot play, the app says why. Retry then goes on at the same place.
 - **Subtitles from the internet**: Find Subtitles searches through your Jellyfin server and adds the subtitle to the item. The server needs a subtitle provider, and your account needs the permission.
 - **Skip buttons**: Skip Intro, Skip Credits, and buttons for recaps, previews and commercials. For each type, choose Off, Ask or Skip automatically. The server must have the media segments of the video.
 - **Autoplay**: when a video ends, the next one starts after a countdown of 10 seconds. For an episode with marked credits, the countdown starts over the credits, and Watch Credits stops it. A playlist, a collection or a folder plays to its end, in order or shuffled.
@@ -79,7 +84,8 @@ There is no terminal app.
 
 ### Downloads and offline use
 
-- **Download**: a movie, a video, an episode, a season or a full show. JellyShelf downloads the original file, with its text subtitles.
+- **Download**: a movie, a video, an episode, a season or a full show. JellyShelf downloads the original file, with its text subtitles. The badge on a picture starts a download, and stops it.
+- **Save as File**: save the original of a video as a normal file in a folder that you choose. The server decides if your account can download.
 - **Keep Downloaded**: for a show, JellyShelf keeps the next 1, 3, 5 or 10 episodes on your computer. It removes such an episode after you watch it.
 - **Offline**: the library, the search and the downloads work with no server. Your progress, played marks and favorites go to the server when it is back.
 - **Storage**: Settings → Storage shows the space that the downloads use, for each server.
@@ -106,8 +112,11 @@ There is no terminal app.
 | Space | Play or pause |
 | Ctrl+Left, Ctrl+Right | Skip back 10 seconds, skip forward 30 seconds |
 | `n` | The next episode |
+| `v` | Turn the subtitles on or off |
+| `9`, `0`, Shift+M | Quieter, louder, mute |
 | `p` | Open or close Now Playing |
 | Shift+F | Fullscreen of the player window |
+| Ctrl+R | Sync with the server |
 | Esc | Back |
 | Ctrl+, | Settings |
 
