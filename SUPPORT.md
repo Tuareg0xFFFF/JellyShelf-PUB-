@@ -2,7 +2,7 @@
 
 JellyShelf is a Jellyfin client for iPhone, iPad, Mac, Apple TV and the Linux desktop. Here is how to get help, report a problem, or ask for a feature.
 
-Last updated: December 27, 2026
+Last updated: December 31, 2026
 
 ## How to get help
 
@@ -97,7 +97,7 @@ Yes. Run `jellyshelf-cli serve` in its own terminal or in a tmux pane. The app a
 Yes. Use picture in picture. The video then plays in a small window over your other apps.
 
 **Does JellyShelf send my data to other places?**
-No. It talks to your Jellyfin servers, and on Linux also to GitHub for updates. In version 1.0.4 or later, an administrator who uses Identify or Choose Picture on iPhone, iPad or Mac also loads preview pictures from their providers. See [PRIVACY.md](PRIVACY.md).
+No. It talks to your Jellyfin servers, and on Linux also to GitHub for updates. An administrator who uses Identify or Choose Picture also loads preview pictures from their providers. These two commands are on iPhone, iPad and Mac in version 1.0.4 or later, and on Linux in version 1.0.5 or later. See [PRIVACY.md](PRIVACY.md).
 
 **How do I delete my data?**
 Remove the server in JellyShelf. [PRIVACY.md](PRIVACY.md#delete-your-data) tells how on each device.
