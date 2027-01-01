@@ -65,7 +65,7 @@ These pictures are from versions 1.0 and 1.0.2, with a real library. The player 
 - **Sort**: by name, date added, release date, rating, runtime, date played or play count, in both directions. Each list remembers its order.
 - **Playlists and collections**: make, change and delete them in the app. For collections, your account needs the permission.
 - **Menus**: right-click an item for Mark as Played, Add to Favorites, Download, Add to Playlist and the other commands.
-- **Metadata**: if you are the administrator of a server with Jellyfin 12.2 or later, the same menu has Edit Metadata…, Identify… (to fix a wrong match) and Choose Picture….
+- **Metadata**: if you are the administrator of a server with Jellyfin 12.2 or later, the same menu also has Edit Metadata, Identify (to fix a wrong match) and Choose Picture.
 - **Back and Forward**: the buttons in the header, or Alt+Left and Alt+Right. The back and forward buttons of a mouse also work, and so does a sideways swipe with two fingers on a touchpad.
 
 ### Playback
@@ -87,7 +87,7 @@ These pictures are from versions 1.0 and 1.0.2, with a real library. The player 
 - **Download**: a movie, an episode, a season, a full show or a home video. You get the original file with its text subtitles. The badge on a movie or an episode starts its download, and stops it while it runs.
 - **Keep Downloaded**: JellyShelf keeps the next 1, 3, 5 or 10 episodes of a show on your computer, and removes each one after you watch it.
 - **Offline**: the library, the search and your downloads work with no server. Your progress, played marks and favorites go to the server when it is back.
-- **Save as File**: save the original video as a normal file, in a folder that you choose. It is an ordinary file: you can copy it, move it or open it in another app.
+- **Save as File**: save the original video in a folder that you choose. It is a normal file: you can copy it, move it or open it in another app.
 - **Permission**: your server decides if your account can download.
 - **Storage**: Settings → Storage shows the space that the downloads use, for each server.
 
