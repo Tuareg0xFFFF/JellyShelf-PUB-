@@ -4,7 +4,7 @@
 
 JellyShelf is an independent, third-party client for [Jellyfin](https://jellyfin.org), the self-hosted media server. It is not affiliated with the Jellyfin project. It plays the movies, shows and home videos on your own server. It runs on Linux, iPhone and iPad, and the Mac and Apple TV apps are on their way.
 
-- **Linux**: free. A desktop app, with the video in a player window of its own.
+- **Linux**: free, with every feature included.
 - **Apple**: [JellyShelf on the App Store](https://apps.apple.com/app/id6849975274), free for iPhone and iPad. The Mac and Apple TV apps are waiting for Apple's review. One optional purchase, JellyShelf Pro (US $4.99), adds downloads, Save as File, Watch Together and Find Subtitles.
 
 JellyShelf is the video sibling of [TomeShelf](https://github.com/Tuareg0xFFFF/TomeShelf-PUB-), my app for audiobooks and podcasts. If you know one, you will find your way around the other.
@@ -34,7 +34,7 @@ Apple TV has some of these, but not all. See [Apple TV](#apple-tv).
 
 ## Linux
 
-JellyShelf for Linux is free, with every feature included. One install gives you two programs:
+One install gives you two programs:
 
 - **JellyShelf** (`jellyshelf-gui`): a GPU-accelerated desktop app.
 - **The daemon** (`jellyshelf-cli`): it plays the video, downloads, and keeps the library. The app starts it for you.
@@ -70,8 +70,8 @@ These pictures are from versions 1.0 and 1.0.2, with a real library. The player 
 
 ### Playback
 
-- **Player window**: mpv plays the video in its own window, with the seek bar, the chapters, the tracks, the speed, the volume and fullscreen. The desktop app is its remote control. It has the same controls, and it also shows the queue and the story, the cast and the ratings of what you watch.
-- **Original quality**: mpv plays the original file. The server converts a video only when its bitrate is above your quality limit, or above a limit that the server sets for you.
+- **Player window**: the video plays in its own window, with the seek bar, the chapters, the tracks, the speed, the volume and fullscreen. The desktop app is its remote control. It has the same controls, and it also shows the queue and the story, the cast and the ratings of what you watch.
+- **Original quality**: JellyShelf plays the original file. The server converts a video only when its bitrate is above your quality limit, or above a limit that the server sets for you.
 - **Streaming quality**: one limit for your home network and one for the internet, from 420 kbps to 80 Mbps, or Maximum. Maximum is the default. You can also change the quality while you watch.
 - **Audio and subtitles**: choose your preferred languages, and the size and the style of the subtitles. One press turns the subtitles on or off, and JellyShelf remembers that for each spoken language.
 - **Find Subtitles**: search for subtitles on the internet, for a movie or an episode, and add them to your server. The server needs a subtitle provider, and your account needs the permission.
