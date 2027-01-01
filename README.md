@@ -253,6 +253,14 @@ This chapter describes version 1.0.4 and later.
 
 ### iPhone, iPad and Mac
 
+<table>
+<tr><td align="center" width="50%"><img src="screenshots/ipad/home.webp" width="440" alt="Home"><br><b>Home</b></td><td align="center" width="50%"><img src="screenshots/ipad/movies.webp" width="440" alt="Movies"><br><b>Movies</b></td></tr>
+<tr><td align="center" width="50%"><img src="screenshots/ipad/movie.webp" width="440" alt="A movie"><br><b>A movie</b></td><td align="center" width="50%"><img src="screenshots/ipad/series.webp" width="440" alt="A show and its episodes"><br><b>A show and its episodes</b></td></tr>
+<tr><td align="center" width="50%"><img src="screenshots/ipad/player.webp" width="440" alt="Player"><br><b>Player</b></td><td align="center" width="50%"><img src="screenshots/ipad/search.webp" width="440" alt="Search"><br><b>Search</b></td></tr>
+</table>
+
+These are from the iPad simulator, with versions 1.0.2 and 1.0.4 and the films of Jellyfin's public demo server.
+
 The library works as it does on Linux: the same sidebar, tabs, pages, search and sort, the same playlists and collections, and the same live updates.
 
 - **First start**: Add Server opens by itself. Type the address of your server, then sign in with a user name and a password, or with Quick Connect. You can add more than one server.
